@@ -1,0 +1,22 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/payments/page": "app/admin/payments/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/courses/[courseId]/page": "app/courses/[courseId]/page.js",
+  "/courses/[courseId]/learn/page": "app/courses/[courseId]/learn/page.js",
+  "/demo/page": "app/demo/page.js",
+  "/achievements/page": "app/achievements/page.js",
+  "/cases/viewer/page": "app/cases/viewer/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/courses/page": "app/courses/page.js",
+  "/faculty/page": "app/faculty/page.js",
+  "/login/page": "app/login/page.js",
+  "/faculty/course-edit/[courseId]/page": "app/faculty/course-edit/[courseId]/page.js",
+  "/page": "app/page.js",
+  "/leaderboard/page": "app/leaderboard/page.js",
+  "/marketing/page": "app/marketing/page.js",
+  "/admin/marketing/page": "app/admin/marketing/page.js",
+  "/signup/page": "app/signup/page.js",
+  "/logout/page": "app/logout/page.js",
+  "/quiz/page": "app/quiz/page.js"
+}
