@@ -1,0 +1,40 @@
+{
+  "name": "currency-input",
+  "version": "1.0.0",
+  "description": "For input number in currency form",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "test",
+    "build": "babel src --out-dir dist --copy-files"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kee940717/test-react.git"
+  },
+  "keywords": [
+    "My",
+    "First",
+    "React"
+  ],
+  "author": "kee1234",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/kee940717/test-react/issues"
+  },
+  "homepage": "https://github.com/kee940717/test-react#readme",
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.3",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-react": "^7.27.1",
+    "babel-core": "^7.0.0-bridge.0",
+    "babel-jest": "^30.1.1",
+    "jest": "^30.1.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "regenerator-runtime": "^0.14.1"
+  },
+  "dependencies": {
+    "currency-input": "file:currency-input-1.0.0.tgz"
+  }
+}
